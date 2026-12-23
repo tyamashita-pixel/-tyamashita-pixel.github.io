@@ -103,6 +103,15 @@ section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom
 .agency-lead{background:var(--navy);color:#eef3f7;border-radius:18px;padding:28px;margin-bottom:18px}
 .agency-lead h3{margin:12px 0 8px;font-size:clamp(21px,3vw,27px);color:#fff;line-height:1.35}
 .agency-lead p{margin:0;color:#b9c6d2;font-size:15px;max-width:86ch}
+.manifesto{background:var(--navy);color:#eef3f7}
+.manifesto .k{font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.22em;font-size:12px;color:var(--red);text-transform:uppercase}
+.manifesto h2{font-size:clamp(44px,7.2vw,84px);font-weight:900;color:#fff;margin:16px 0 20px;line-height:1.02}
+.manifesto h2 em{font-style:normal;color:var(--red)}
+.manifesto .m-lead{font-size:clamp(18px,2.3vw,23px);font-weight:700;color:#fff;margin:0;max-width:42em;line-height:1.6}
+.manifesto .m-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 44px;margin-top:38px}
+@media(max-width:860px){.manifesto .m-grid{grid-template-columns:1fr}}
+.manifesto .m-label{display:block;font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.18em;font-size:12px;color:var(--red);text-transform:uppercase;margin-bottom:10px}
+.manifesto .m-grid p{margin:0;color:#b9c6d2;font-size:15.5px}
 .future-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 26px}
 @media(max-width:860px){.future-grid{grid-template-columns:1fr}}
 .record-head{font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.18em;font-size:12px;color:var(--red);text-transform:uppercase;margin:28px 0 12px}
@@ -195,6 +204,7 @@ footer{padding:34px 0 44px;color:var(--muted);font-size:13px}
     </a>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
     <nav class="main" id="mainNav" aria-label="Main">
+      <a href="#philosophy" data-en="Philosophy" data-ja="企業理念">Philosophy</a>
       <a href="#products" data-en="Products" data-ja="プロダクト">Products</a>
       <a href="#business" data-en="Business" data-ja="事業内容">Business</a>
       <a href="#works" data-en="Works" data-ja="作品・チャンネル">Works</a>
@@ -238,6 +248,25 @@ footer{padding:34px 0 44px;color:var(--muted);font-size:13px}
       <figcaption data-en="Yanaka Ginza, Tokyo — one of the neighbourhoods featured in Mario Walks. (Representative street photograph)" data-ja="東京・谷中ぎんざ — MARIO WALKSで取り上げる街のひとつ（イメージ写真）">Yanaka Ginza, Tokyo — one of the neighbourhoods featured in Mario Walks. (Representative street photograph)</figcaption>
     </figure>
   </div>
+
+  <!-- PHILOSOPHY -->
+  <section class="manifesto" id="philosophy">
+    <div class="wrap">
+      <div class="k" data-en="Philosophy" data-ja="企業理念">Philosophy</div>
+      <h2 class="display" data-en="Trust, not fear." data-ja="恐れるな。信頼せよ。">Trust, not <em>fear.</em></h2>
+      <p class="m-lead" data-en="AI is genuinely useful — and the platforms behind it can be trusted. We don't just say it. We prove it, with work anyone can check." data-ja="AIは、本当に役に立つ。その基盤となるプラットフォームは、信頼できる。言葉では言わない。誰もが検証できる仕事で、証明する。">AI is genuinely useful — and the platforms behind it can be trusted. We don't just say it. We prove it, with work anyone can check.</p>
+      <div class="m-grid">
+        <div>
+          <span class="m-label" data-en="Open by default" data-ja="すべてを、オープンに">Open by default</span>
+          <p data-en="Fear grows where nothing can be checked. Trust grows where everything can. So we hide nothing: real streets, real footage, verified results — every work we release is evidence the world can inspect for itself." data-ja="検証できない場所に、恐れが育つ。検証できる場所に、信頼が育つ。だから私たちは何も隠さない。本物の街、本物の映像、検証された結果。公開するすべてが、世界が自ら確かめられる証拠です。">Fear grows where nothing can be checked. Trust grows where everything can. So we hide nothing: real streets, real footage, verified results — every work we release is evidence the world can inspect for itself.</p>
+        </div>
+        <div>
+          <span class="m-label" data-en="Abuse ends" data-ja="悪用を、終わらせる">Abuse ends</span>
+          <p data-en="Today, scam ads that steal famous faces run unchecked. We believe they end when honest, verifiable AI work becomes the norm — and we intend to be part of that proof. One person. One AI partner. Building in the open." data-ja="今、有名人の顔を盗む詐欺広告が野放しになっている。正直で検証可能なAIの使い方が当たり前になれば、あの悪用は終わる。私たちはその証明の一部でありたい。ひとりの人間と、相棒のAI。すべてをオープンに、作り続けます。">Today, scam ads that steal famous faces run unchecked. We believe they end when honest, verifiable AI work becomes the norm — and we intend to be part of that proof. One person. One AI partner. Building in the open.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- PRODUCTS -->
   <section class="alt" id="products">
