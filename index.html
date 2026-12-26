@@ -13,6 +13,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Yamako Kikaku Co., Ltd.","alternateName":"山幸企画株式会社","url":"https://yamakokikaku.com","email":"t.yamashita@yamakokikaku.com","foundingDate":"2026-05-27","founder":{"@type":"Person","name":"Teppei Yamashita"},"address":{"@type":"PostalAddress","postalCode":"234-0056","addressCountry":"JP","addressRegion":"Kanagawa","addressLocality":"Yokohama, Konan-ku","streetAddress":"410-11 Noba-cho"},"description":"Video production company producing walking videos and original animation for YouTube and social media."}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Mario Walks?", "acceptedAnswer": {"@type": "Answer", "text": "Mario Walks is our walking-video series: real neighbourhoods of Tokyo and Yokohama, walked on foot and filmed at street level, with the real sound of the streets and English titles and captions. A new episode premieres every Saturday at 22:00 Japan time on YouTube."}}, {"@type": "Question", "name": "Where can I watch the episodes?", "acceptedAnswer": {"@type": "Answer", "text": "On the Mario channel on YouTube — every episode is free to watch, and the full set is collected in the “Tokyo & Yokohama Walks” playlist. Each place page on this site links to its episode and gives the route in walking order."}}, {"@type": "Question", "name": "How is each episode made?", "acceptedAnswer": {"@type": "Answer", "text": "Our founder films each walk on location, on foot. Editing, captions and verification run through our AI-agent pipeline — MARIO, the AI partner named on our Production System page — with mechanical checks on order, captions and sound before anything is published. One person, one AI partner, one repeatable standard."}}, {"@type": "Question", "name": "What is Tomato Time?", "acceptedAnswer": {"@type": "Answer", "text": "Tomato Time is our original animation line: Tomato-kun, a small tomato character, rides trains and walks through Japan in gentle, sleep-friendly episodes. It is our second series, published on its own YouTube channel alongside the live-action Mario Walks."}}, {"@type": "Question", "name": "What are the quietest neighbourhoods to walk in Tokyo?", "acceptedAnswer": {"@type": "Answer", "text": "Start with Yanaka for old-Tokyo back lanes, Sugamo for its temple shopping street, Kiba and Fukagawa for canals and shrine streets, and Mejiro for a quiet residential walk between a cathedral and a garden. Each has its own page here, with the episode and the route."}}, {"@type": "Question", "name": "Is Yanaka worth visiting?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — Yanaka is one of the last old neighbourhoods of Tokyo: a shopping street of century-old shops at Yanaka Ginza, Tennoji Temple, the great cemetery and back lanes throughout. Our Yanaka episode starts at Nippori Station and follows exactly the route a visitor can walk."}}, {"@type": "Question", "name": "When is the best time of day to walk Tokyo's old neighbourhoods?", "acceptedAnswer": {"@type": "Answer", "text": "Our episodes are filmed across the day — a rainy morning on Sugamo's Jizo-dori, a December evening on Chofu's yokai street, Shinbashi from daylight into night. As a rule from our own filming: go when the neighbourhood is living its everyday life — shops open, streets at their normal pace — rather than at peak sightseeing hours."}}, {"@type": "Question", "name": "Do I need to speak Japanese to walk these areas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every walk on this site starts at a named train station, and the routes run through ordinary neighbourhood streets where station signs and maps carry English. The episodes themselves are English-first — titles, captions and place cards — so you can preview the whole walk before you go."}}, {"@type": "Question", "name": "How do I get to the places in the videos?", "acceptedAnswer": {"@type": "Answer", "text": "Each episode starts at a named station — Nippori for Yanaka, Sugamo Station for Sugamo, Kiba Station for Kiba, Sakuragicho for Minatomirai, and so on. The place pages on this site list the start and finish stations and the route in walking order for every episode."}}, {"@type": "Question", "name": "Can I follow the same route myself?", "acceptedAnswer": {"@type": "Answer", "text": "Yes — that is what the place pages are for. Each page gives the route as an ordered list, the highlights in the order you will meet them, and the practical facts from the episode itself, so you can walk the same streets in the same order."}}]}
+</script>
 <style>
 :root{
   --bg:#ffffff; --bg2:#f4f5f3; --ink:#101418; --ink2:#3d454f; --muted:#6b7684;
@@ -186,6 +189,23 @@ table.profile th{width:34%;background:var(--bg2);font-weight:800;white-space:now
 .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
 #copyNote{font-size:13px;color:#8fe3a0;min-height:20px;margin-top:10px}
 
+
+/* Walks index + FAQ */
+.walks-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.walks-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.walks-grid{grid-template-columns:1fr}}
+.walk-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.walk-card:hover{border-color:var(--red)}
+.walk-card .wc-place{font-family:"Archivo",sans-serif;font-weight:900;font-size:19px;line-height:1.25}
+.walk-card .wc-city{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--red);text-transform:uppercase}
+.walk-card p{margin:0;color:var(--ink2);font-size:13.5px;flex:1}
+.walk-card .wc-status{font-size:12px;font-weight:800;color:var(--muted)}
+.faq-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:860px){.faq-list{grid-template-columns:1fr}}
+.faq-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.faq-card h3{margin:0 0 6px;font-size:16px;line-height:1.45}
+.faq-card p{margin:0;color:var(--ink2);font-size:14px}
+
 footer{padding:34px 0 44px;color:var(--muted);font-size:13px}
 .footer-in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
 [hidden]{display:none !important}
@@ -205,6 +225,8 @@ footer{padding:34px 0 44px;color:var(--muted);font-size:13px}
       <a href="#products" data-en="Products" data-ja="プロダクト">Products</a>
       <a href="#business" data-en="Business" data-ja="事業内容">Business</a>
       <a href="#works" data-en="Works" data-ja="作品・チャンネル">Works</a>
+      <a href="#walks" data-en="Walks" data-ja="散歩シリーズ">Walks</a>
+      <a href="#faq" data-en="FAQ" data-ja="よくある質問">FAQ</a>
       <a href="#system" data-en="Production System" data-ja="制作体制">Production System</a>
       <a href="#company" data-en="Company" data-ja="会社概要">Company</a>
       <a href="#contact" data-en="Contact" data-ja="お問い合わせ">Contact</a>
@@ -460,6 +482,139 @@ footer{padding:34px 0 44px;color:var(--muted);font-size:13px}
   </section>
 
   <!-- SYSTEM -->
+
+  <!-- WALKS INDEX -->
+  <section class="alt" id="walks">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">Mario Walks — Episode Guide</div>
+        <h2 class="display" data-en="Walk the episodes" data-ja="エピソード・ガイド">Walk the episodes</h2>
+        <p data-en="One page per neighbourhood: the episode, the route in walking order, the highlights and the practical facts — so you can preview each walk, or follow it yourself." data-ja="街ごとに1ページ：動画、歩く順序のルート、見どころ、実用情報——予習にも、実際に歩くガイドにも。">One page per neighbourhood: the episode, the route in walking order, the highlights and the practical facts — so you can preview each walk, or follow it yourself.</p>
+      </div>
+      <div class="walks-grid">
+        <a class="walk-card" href="walks/chofu/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Chofu" data-ja="調布">Chofu</span>
+          <p data-en="Kitaro's home street after dark — yokai statues, a tea house and a shrine grove." data-ja="鬼太郎の街を夜に歩く——妖怪の像、茶屋、そして神社の森。">Kitaro's home street after dark — yokai statues, a tea house and a shrine grove.</p>
+          <span class="wc-status" data-en="Premieres Saturday, December 26, 2026" data-ja="Saturday, December 26, 2026 公開予定">Premieres Saturday, December 26, 2026</span>
+        </a>
+        <a class="walk-card" href="walks/tamachi/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Tamachi &amp; Shibaura" data-ja="田町・芝浦">Tamachi &amp; Shibaura</span>
+          <p data-en="Canal-side home streets, back lanes — and the corner where Tokyo Tower fills the frame." data-ja="運河沿いのホームストリートと裏路地——そして東京タワーが画面いっぱいに現れる角。">Canal-side home streets, back lanes — and the corner where Tokyo Tower fills the frame.</p>
+          <span class="wc-status" data-en="Premieres Saturday, January 2, 2027" data-ja="Saturday, January 2, 2027 公開予定">Premieres Saturday, January 2, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/mejiro/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Mejiro" data-ja="目白">Mejiro</span>
+          <p data-en="Kenzo Tange's stainless-steel cathedral, ten minutes from a samurai clan's pond garden." data-ja="丹下健三のステンレス大聖堂と、10分先の武家屋敷の池泉庭園。">Kenzo Tange's stainless-steel cathedral, ten minutes from a samurai clan's pond garden.</p>
+          <span class="wc-status" data-en="Premieres Saturday, January 9, 2027" data-ja="Saturday, January 9, 2027 公開予定">Premieres Saturday, January 9, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/sugamo/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Sugamo" data-ja="巣鴨">Sugamo</span>
+          <p data-en="800 metres of old shops on Jizo-dori, a healing statue, and rain that suits the street." data-ja="地蔵通りの800mの老舗商店街、痛みを抜くお地蔵さま、そして通りに似合う雨。">800 metres of old shops on Jizo-dori, a healing statue, and rain that suits the street.</p>
+          <span class="wc-status" data-en="Premieres Saturday, January 16, 2027" data-ja="Saturday, January 16, 2027 公開予定">Premieres Saturday, January 16, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/minatomirai/">
+          <span class="wc-city">Yokohama</span>
+          <span class="wc-place" data-en="Minatomirai" data-ja="みなとみらい">Minatomirai</span>
+          <p data-en="Sakuragicho to the Red Brick Warehouses: a tall ship, a pier and the whole waterfront." data-ja="桜木町から赤レンガ倉庫まで——帆船と桟橋と、水辺の全部。">Sakuragicho to the Red Brick Warehouses: a tall ship, a pier and the whole waterfront.</p>
+          <span class="wc-status" data-en="Premieres Saturday, January 23, 2027" data-ja="Saturday, January 23, 2027 公開予定">Premieres Saturday, January 23, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/ryogoku/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Ryogoku" data-ja="両国">Ryogoku</span>
+          <p data-en="The Kokugikan, a daimyo garden by the Sumida River — and quail hot pot to finish." data-ja="国技館、隅田川沿いの大名庭園——そして締めはうずら鍋。">The Kokugikan, a daimyo garden by the Sumida River — and quail hot pot to finish.</p>
+          <span class="wc-status" data-en="Premieres Saturday, January 30, 2027" data-ja="Saturday, January 30, 2027 公開予定">Premieres Saturday, January 30, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/yanaka/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Yanaka" data-ja="谷中">Yanaka</span>
+          <p data-en="Back lanes, century-old shops, cats and croquettes — from Nippori Station." data-ja="裏路地、100年の老舗、猫とコロッケ——日暮里駅から。">Back lanes, century-old shops, cats and croquettes — from Nippori Station.</p>
+          <span class="wc-status" data-en="Premieres Saturday, February 6, 2027" data-ja="Saturday, February 6, 2027 公開予定">Premieres Saturday, February 6, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/kiba/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Kiba &amp; Fukagawa" data-ja="木場・深川">Kiba &amp; Fukagawa</span>
+          <p data-en="Edo's lumber canals, the shrine where sumo began, and a café buried in dried flowers." data-ja="江戸の材木運河、相撲が始まった神社、ドライフラワーに埋もれたカフェ。">Edo's lumber canals, the shrine where sumo began, and a café buried in dried flowers.</p>
+          <span class="wc-status" data-en="Premieres Saturday, February 13, 2027" data-ja="Saturday, February 13, 2027 公開予定">Premieres Saturday, February 13, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/shinbashi/">
+          <span class="wc-city">Tokyo</span>
+          <span class="wc-place" data-en="Shinbashi" data-ja="新橋">Shinbashi</span>
+          <p data-en="A black locomotive at SL Square, a shrine in the alleys, and two underground building mazes." data-ja="SL広場の黒い機関車、路地の神社、そして2つの地下ビルの迷宮。">A black locomotive at SL Square, a shrine in the alleys, and two underground building mazes.</p>
+          <span class="wc-status" data-en="Premieres Saturday, February 20, 2027" data-ja="Saturday, February 20, 2027 公開予定">Premieres Saturday, February 20, 2027</span>
+        </a>
+        <a class="walk-card" href="walks/ishikawacho/">
+          <span class="wc-city">Yokohama</span>
+          <span class="wc-place" data-en="Ishikawacho &amp; Chinatown" data-ja="石川町・中華街">Ishikawacho &amp; Chinatown</span>
+          <p data-en="Chinatown's gates, pork buns since 1893, a 1930 apartment house and a 1959 kissaten." data-ja="中華街の門、1893年からの豚まん、1930年のアパートと1959年の喫茶店。">Chinatown's gates, pork buns since 1893, a 1930 apartment house and a 1959 kissaten.</p>
+          <span class="wc-status" data-en="On YouTube now" data-ja="YouTubeで公開中">On YouTube now</span>
+        </a>
+        <a class="walk-card" href="walks/kannai/">
+          <span class="wc-city">Yokohama</span>
+          <span class="wc-place" data-en="Kannai" data-ja="関内">Kannai</span>
+          <p data-en="A baseball stadium, a Christmas market, Yokohama Park — and a giant Slime by the station." data-ja="野球場、クリスマスマーケット、横浜公園——そして駅そばの巨大スライム。">A baseball stadium, a Christmas market, Yokohama Park — and a giant Slime by the station.</p>
+          <span class="wc-status" data-en="On YouTube now" data-ja="YouTubeで公開中">On YouTube now</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="k">FAQ</div>
+        <h2 class="display" data-en="Questions, answered" data-ja="よくある質問">Questions, answered</h2>
+        <p data-en="What viewers and visitors ask us about Mario Walks, Tomato Time and walking Tokyo and Yokohama — answered plainly." data-ja="MARIO WALKS、TOMATO TIME、そして東京・横浜の歩き方について、視聴者と訪問者から寄せられる質問に、率直にお答えします。">What viewers and visitors ask us about Mario Walks, Tomato Time and walking Tokyo and Yokohama — answered plainly.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-card">
+          <h3 data-en="What is Mario Walks?" data-ja="MARIO WALKSとは？">What is Mario Walks?</h3>
+          <p data-en="Mario Walks is our walking-video series: real neighbourhoods of Tokyo and Yokohama, walked on foot and filmed at street level, with the real sound of the streets and English titles and captions. A new episode premieres every Saturday at 22:00 Japan time on YouTube." data-ja="MARIO WALKSは私たちの散歩動画シリーズです。東京と横浜の実際の街を徒歩で撮影し、通りの実音、英語のタイトルと字幕で届けます。新作は毎週土曜22:00（日本時間）にYouTubeで公開します。">Mario Walks is our walking-video series: real neighbourhoods of Tokyo and Yokohama, walked on foot and filmed at street level, with the real sound of the streets and English titles and captions. A new episode premieres every Saturday at 22:00 Japan time on YouTube.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="Where can I watch the episodes?" data-ja="動画はどこで見られますか？">Where can I watch the episodes?</h3>
+          <p data-en="On the Mario channel on YouTube — every episode is free to watch, and the full set is collected in the “Tokyo &amp; Yokohama Walks” playlist. Each place page on this site links to its episode and gives the route in walking order." data-ja="YouTubeのMarioチャンネルで、全話無料です。全話は「Tokyo &amp; Yokohama Walks」プレイリストにまとまっています。このサイトの各プレイスページから各話へリンクし、歩く順序のルートも載せています。">On the Mario channel on YouTube — every episode is free to watch, and the full set is collected in the “Tokyo &amp; Yokohama Walks” playlist. Each place page on this site links to its episode and gives the route in walking order.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="How is each episode made?" data-ja="各話はどうやって作られていますか？">How is each episode made?</h3>
+          <p data-en="Our founder films each walk on location, on foot. Editing, captions and verification run through our AI-agent pipeline — MARIO, the AI partner named on our Production System page — with mechanical checks on order, captions and sound before anything is published. One person, one AI partner, one repeatable standard." data-ja="代表が現地を徒歩で撮影します。編集、字幕、検証はAIエージェントのパイプライン——制作体制ページのAIパートナー「MARIO」——が担い、公開前に順序・字幕・音の機械チェックを行います。1人と1体のAIパートナー、再現可能な1つの基準です。">Our founder films each walk on location, on foot. Editing, captions and verification run through our AI-agent pipeline — MARIO, the AI partner named on our Production System page — with mechanical checks on order, captions and sound before anything is published. One person, one AI partner, one repeatable standard.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="What is Tomato Time?" data-ja="TOMATO TIMEとは？">What is Tomato Time?</h3>
+          <p data-en="Tomato Time is our original animation line: Tomato-kun, a small tomato character, rides trains and walks through Japan in gentle, sleep-friendly episodes. It is our second series, published on its own YouTube channel alongside the live-action Mario Walks." data-ja="TOMATO TIMEは私たちのオリジナルアニメーションです。小さなトマトのキャラクター「トマトくん」が電車に乗り、日本を歩く、眠りにやさしいシリーズ。実写のMARIO WALKSと並ぶ、もう1つのシリーズとして専用チャンネルで公開しています。">Tomato Time is our original animation line: Tomato-kun, a small tomato character, rides trains and walks through Japan in gentle, sleep-friendly episodes. It is our second series, published on its own YouTube channel alongside the live-action Mario Walks.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="What are the quietest neighbourhoods to walk in Tokyo?" data-ja="東京で静かに歩ける街は？">What are the quietest neighbourhoods to walk in Tokyo?</h3>
+          <p data-en="Start with Yanaka for old-Tokyo back lanes, Sugamo for its temple shopping street, Kiba and Fukagawa for canals and shrine streets, and Mejiro for a quiet residential walk between a cathedral and a garden. Each has its own page here, with the episode and the route." data-ja="下町の裏路地なら谷中、寺の商店街なら巣鴨、運河と神社の通りなら木場・深川、大聖堂と庭園の間の静かな住宅街なら目白がおすすめです。それぞれに専用ページがあり、動画とルートを載せています。">Start with Yanaka for old-Tokyo back lanes, Sugamo for its temple shopping street, Kiba and Fukagawa for canals and shrine streets, and Mejiro for a quiet residential walk between a cathedral and a garden. Each has its own page here, with the episode and the route.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="Is Yanaka worth visiting?" data-ja="谷中は行く価値がありますか？">Is Yanaka worth visiting?</h3>
+          <p data-en="Yes — Yanaka is one of the last old neighbourhoods of Tokyo: a shopping street of century-old shops at Yanaka Ginza, Tennoji Temple, the great cemetery and back lanes throughout. Our Yanaka episode starts at Nippori Station and follows exactly the route a visitor can walk." data-ja="はい。谷中は東京に残る数少ない昔ながらの街で、谷中銀座の100年の老舗、天王寺、大きな霊園、裏路地があります。谷中編は日暮里駅から始まり、訪問者がそのまま歩けるルートをたどります。">Yes — Yanaka is one of the last old neighbourhoods of Tokyo: a shopping street of century-old shops at Yanaka Ginza, Tennoji Temple, the great cemetery and back lanes throughout. Our Yanaka episode starts at Nippori Station and follows exactly the route a visitor can walk.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="When is the best time of day to walk Tokyo's old neighbourhoods?" data-ja="東京の古い街を歩くのに良い時間帯は？">When is the best time of day to walk Tokyo's old neighbourhoods?</h3>
+          <p data-en="Our episodes are filmed across the day — a rainy morning on Sugamo's Jizo-dori, a December evening on Chofu's yokai street, Shinbashi from daylight into night. As a rule from our own filming: go when the neighbourhood is living its everyday life — shops open, streets at their normal pace — rather than at peak sightseeing hours." data-ja="私たちの動画は一日を通して撮影しています——雨の朝の巣鴨・地蔵通り、12月の夕方の調布の妖怪ストリート、昼から夜への新橋。撮影からの原則は、観光のピークではなく、店が開き通りが日常のペースで動いている時間に行くことです。">Our episodes are filmed across the day — a rainy morning on Sugamo's Jizo-dori, a December evening on Chofu's yokai street, Shinbashi from daylight into night. As a rule from our own filming: go when the neighbourhood is living its everyday life — shops open, streets at their normal pace — rather than at peak sightseeing hours.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="Do I need to speak Japanese to walk these areas?" data-ja="これらの地域を歩くのに日本語は必要ですか？">Do I need to speak Japanese to walk these areas?</h3>
+          <p data-en="No. Every walk on this site starts at a named train station, and the routes run through ordinary neighbourhood streets where station signs and maps carry English. The episodes themselves are English-first — titles, captions and place cards — so you can preview the whole walk before you go." data-ja="いいえ。このサイトの歩きはすべて名前のある駅から始まり、駅の案内や地図に英語がある日常の住宅街を通ります。動画自体も英語主軸——タイトル、字幕、地名カード——なので、行く前に歩き全体を予習できます。">No. Every walk on this site starts at a named train station, and the routes run through ordinary neighbourhood streets where station signs and maps carry English. The episodes themselves are English-first — titles, captions and place cards — so you can preview the whole walk before you go.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="How do I get to the places in the videos?" data-ja="動画の場所へはどう行けばいいですか？">How do I get to the places in the videos?</h3>
+          <p data-en="Each episode starts at a named station — Nippori for Yanaka, Sugamo Station for Sugamo, Kiba Station for Kiba, Sakuragicho for Minatomirai, and so on. The place pages on this site list the start and finish stations and the route in walking order for every episode." data-ja="各話は名前のある駅から始まります——谷中は日暮里駅、巣鴨は巣鴨駅、木場は木場駅、みなとみらいは桜木町駅、など。このサイトのプレイスページに、全話の出発・終点の駅と、歩く順序のルートを載せています。">Each episode starts at a named station — Nippori for Yanaka, Sugamo Station for Sugamo, Kiba Station for Kiba, Sakuragicho for Minatomirai, and so on. The place pages on this site list the start and finish stations and the route in walking order for every episode.</p>
+        </div>
+        <div class="faq-card">
+          <h3 data-en="Can I follow the same route myself?" data-ja="同じルートを自分で歩けますか？">Can I follow the same route myself?</h3>
+          <p data-en="Yes — that is what the place pages are for. Each page gives the route as an ordered list, the highlights in the order you will meet them, and the practical facts from the episode itself, so you can walk the same streets in the same order." data-ja="はい——そのためのプレイスページです。各ページに、順序つきのルート一覧、出会う順の見どころ、そして動画自体からの実用情報を載せています。同じ通りを、同じ順序で歩けます。">Yes — that is what the place pages are for. Each page gives the route as an ordered list, the highlights in the order you will meet them, and the practical facts from the episode itself, so you can walk the same streets in the same order.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="alt" id="system">
     <div class="wrap">
       <div class="sec-head">
